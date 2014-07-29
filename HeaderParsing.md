@@ -1,4 +1,6 @@
+This is a list of error handling behaviours that might be interesting to define for HTTP header parsing as part of an optional-to-support specification.
 
+_Please include references to existing browser behaviours, bugs, etc. where possible._
 
 ## Multiple Instances of single-value headers
 
