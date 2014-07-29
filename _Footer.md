@@ -1,0 +1,1 @@
+NOTE: All contributions are made under [these terms](https://github.com/httpwg/http-extensions/blob/master/CONTRIBUTING.md).
