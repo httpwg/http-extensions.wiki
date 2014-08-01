@@ -1,0 +1,1 @@
+See [Client-Initiated Content-Encoding](http://tools.ietf.org/html/draft-reschke-http-cice)
