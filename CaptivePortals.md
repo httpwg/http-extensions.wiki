@@ -5,10 +5,12 @@ Current practice around them is fairly ad hoc; therefore, a first step at improv
 Beyond that, there are a few interesting problems to solve, including:
 
 * **False Positives** - some networks don't use a Web browser interface to log in; e.g., they [require a VPN to access the network](http://stackoverflow.com/questions/14606131/using-captive-network-assistant-on-macosx-to-connect-to-vpn). 
-* **False Negatives** - because so many different heuristics are used, it's common for an OS or browser to think it's on an open network, [when in fact there is a captive portal](https://discussions.apple.com/thread/6251349).
+* **False Negatives** - because so many different heuristics are used, it's common for an OS or browser to think it's on an open network, [when in fact there is a captive portal](https://discussions.apple.com/thread/6251349).  Captive portals may also purposefully attempt to fool OS or users into thinking an open network is present.
 * **Longevity** - often, it's necessary to [repeatedly log into a captive portal](https://community.aerohive.com/aerohive/topics/ios_7_captive_portal_issues). This could be because of limitations in the portal itself, or in the OS-side detection (some implementations don't send Cookies, for example).
 * **Non-Internet Networks** - [some applications](http://forum.piratebox.cc/read.php?9,8879) and/or networks don't assume Internet access, but captive portal detection often conflates "network access" with "Internet access". This causes people to do strange workarounds.
 * **Confusion** - badly deployed captive portals can confuse users as well as user agents (e.g., caches) about the identity of the site being accessed vs. the identity of the portal, e.g., when the portal cert doesn't match the requested site, or the wrong site icon gets cached.
+* **DNSSEC** - most portals respond with bogus DNS answers, which interoperate poorly with host-validating DNSSEC.
+* **TLS** - portals that attempt to intercept TLS sessions (HTTPS, IMAPS, or other) can cause certificate error messages on clients, encouraging bad practice to click through such errors.
 
 Stakeholders in this discussion include:
 
