@@ -17,3 +17,11 @@ and the trailers portion of the above spec (which needs a major update to use Tr
 ## Response Time
 
 For performance analytics servers could add a trailer record to indicate the server execution/response time. This could be either the date/time when the response finished writing or the duration/time it took to write the response. This can be useful in scenarios where the application server sits behind a load balancer, reverse proxy or other intermediary system that might skew the result.
+
+## Security Correlation Tokens
+
+An application may not be able to issue correlation token cookies (to avoid XSRF attacks) on pages with forms until the form's HTML has been rendered server side. 
+
+## Content-Status
+
+New mechanisms could be built upon Trailers, such as the ability to signal invalid content, without the need to buffer said content.
