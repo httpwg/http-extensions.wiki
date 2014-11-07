@@ -25,3 +25,7 @@ An application may not be able to issue correlation token cookies (to avoid XSRF
 ## Content-Status
 
 New mechanisms could be built upon Trailers, such as the ability to signal invalid content, without the need to buffer said content.
+
+## Pagination
+
+Pagination mechanisms can add a ```link ?afterId=42; rel="next" ``` in a trailer. Such a mechanism would not paginate with a SQL ```limit``` statement but with ```WHERE id>42 LIMIT 20```
