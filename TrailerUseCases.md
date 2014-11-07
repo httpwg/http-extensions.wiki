@@ -10,3 +10,6 @@ A server that generates dynamic content may not be able to assign ETags (and oth
 
 Again, putting a signature in the trailers allows servers to avoid buffering content.
 
+## Response Time
+
+For performance analytics servers could add a trailer record to indicate the server execution/response time. This could be either the date/time when the response finished writing or the duration/time it took to write the response. This can be useful in scenarios where the application server sits behind a load balancer, reverse proxy or other intermediary system that might skew the result.
