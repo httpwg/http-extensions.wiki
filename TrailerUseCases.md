@@ -1,0 +1,1 @@
+_This page documents use cases for trailers -- not strictly a HTTP extension, since they're already defined, but poorly supported._
