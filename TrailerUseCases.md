@@ -24,7 +24,7 @@ An application may not be able to issue correlation token cookies (to avoid XSRF
 
 ## Content-Status
 
-New mechanisms could be built upon Trailers, such as the ability to signal invalid content, without the need to buffer said content.
+Ability to "update an HTTP status code" when an issue is discovered in flight.
 
 ## Pagination
 
