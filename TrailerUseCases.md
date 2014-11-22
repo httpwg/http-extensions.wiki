@@ -29,3 +29,7 @@ Ability to "update an HTTP status code" when an issue is discovered in flight.
 ## Pagination
 
 Pagination mechanisms can add a ```link ?afterId=42; rel="next" ``` in a trailer. Such a mechanism would not paginate with a SQL ```limit``` statement but with ```WHERE id>42 LIMIT 20```
+
+## Server-Timing
+
+`Server-Timing` metrics, as [proposed by @igrigorik](https://gist.github.com/igrigorik/97dfe5ea9b4a85162e25), would be best placed in a trailer. As with most use cases mentioned, leveraging a trailer allows the server to avoid buffering the response.
