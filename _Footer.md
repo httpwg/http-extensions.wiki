@@ -1,1 +1,1 @@
-NOTE: All contributions are made under [these terms](https://github.com/httpwg/http-extensions/blob/master/CONTRIBUTING.md).
+This wiki is no longer in use; see the [HTTP WG Wiki](https://github.com/httpwg/wiki).
