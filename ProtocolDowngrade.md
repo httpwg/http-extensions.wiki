@@ -1,1 +1,0 @@
-See [The Over-Version HTTP Response Header Field](http://tools.ietf.org/html/draft-nottingham-http-over-version)
