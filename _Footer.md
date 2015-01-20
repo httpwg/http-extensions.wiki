@@ -1,1 +1,1 @@
-This wiki is no longer in use; see the [HTTP WG Wiki](https://github.com/httpwg/wiki).
+This wiki is no longer in use; see the [HTTP WG Wiki](https://github.com/httpwg/wiki/wiki).
