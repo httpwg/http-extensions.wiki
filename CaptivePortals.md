@@ -1,1 +1,1 @@
-[moved](https://github.com/httpwg/wiki/wiki/CaptivePortals)
+[moved](https://github.com/httpwg/wiki/wiki/Captive-Portals)
